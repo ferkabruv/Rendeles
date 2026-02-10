@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Rendeles": {
+      "commandName": "Project",
+      "commandLineArgs": "--stat"
+    }
+  }
+}
